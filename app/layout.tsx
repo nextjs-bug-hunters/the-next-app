@@ -32,6 +32,7 @@ export default function RootLayout({
           <Link href="/">Home</Link>
           <Link href="/about">About</Link>
           <Link href="/shop">Shop</Link>
+          <Link href="/login">Login</Link>
           <Link href="/weather">Weather</Link>
         </nav>
         {children}
