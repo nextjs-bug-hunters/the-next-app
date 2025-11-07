@@ -1,8 +1,10 @@
+import MyButton from "../_components/Button";
+
 export default function AboutPage() {
   return (
     <main>
       <h1>About Page</h1>
-      <p>This is the about page of the application.</p>
+      <MyButton />
     </main>
   );
 }
