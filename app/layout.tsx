@@ -31,7 +31,8 @@ export default function RootLayout({
         <nav>
           <Link href="/">Home</Link> |{" "}
           <Link href="/about">About</Link> |{" "}
-          <Link href="/shop">Shop</Link>
+          <Link href="/shop">Shop</Link> |{" "}
+          <Link href="/foot">Foot</Link>
         </nav>
         {children}
       </body>
